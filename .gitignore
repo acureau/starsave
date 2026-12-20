@@ -1,0 +1,12 @@
+# Build and packaging output
+/build/
+/build-*/
+/releases/
+
+# Local tooling and editor state
+.cache/
+.clangd/
+compile_commands.json
+CMakeUserPresets.json
+*.starsave.bak
+.DS_Store

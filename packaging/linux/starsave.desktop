@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Starsave
+Comment=Starbound player save editor
+Exec=starsave %f
+Icon=starsave
+Terminal=false
+Categories=Game;Utility;
