@@ -4,6 +4,10 @@ A cross-platform save editor for Starbound 1.4.4 based on [@wizzomafizzo](https:
 
 *I am not afiliated in any way with Starbound, Chucklefish, or Starcheat. I will not maintain this software unless you create an issue.*
 
+<p align="center">
+  <img src="resources/screenshot.png" alt="Starsave screenshot" width="960">
+</p>
+
 ## Features
 
 - Edit character identity, stats, currencies, description and species, with a live sprite preview.
